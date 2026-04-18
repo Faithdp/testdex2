@@ -1,0 +1,56 @@
+{
+  "_format": "hh-sol-artifact-1",
+  "contractName": "MockModule",
+  "sourceName": "contracts/mocks/MockModule.sol",
+  "abi": [
+    {
+      "inputs": [
+        {
+          "internalType": "address",
+          "name": "user",
+          "type": "address"
+        }
+      ],
+      "name": "getQualityFactor",
+      "outputs": [
+        {
+          "internalType": "uint256",
+          "name": "",
+          "type": "uint256"
+        }
+      ],
+      "stateMutability": "view",
+      "type": "function"
+    },
+    {
+      "inputs": [],
+      "name": "qualityFactor",
+      "outputs": [
+        {
+          "internalType": "uint256",
+          "name": "",
+          "type": "uint256"
+        }
+      ],
+      "stateMutability": "view",
+      "type": "function"
+    },
+    {
+      "inputs": [
+        {
+          "internalType": "uint256",
+          "name": "_factor",
+          "type": "uint256"
+        }
+      ],
+      "name": "setQualityFactor",
+      "outputs": [],
+      "stateMutability": "nonpayable",
+      "type": "function"
+    }
+  ],
+  "bytecode": "0x6080806040523460135760cc908160188239f35b5f80fdfe60808060405260043610156011575f80fd5b5f3560e01c9081634e7f911d14607f5750806361720d901460695763c4c44d5a146039575f80fd5b3460655760203660031901126065576004356001600160a01b0381160360655760205f54604051908152f35b5f80fd5b3460655760203660031901126065576004355f55005b346065575f3660031901126065576020905f548152f3fea2646970667358221220473f7492af2c321c1510da9676e463d688af02024b7f7a4bd4c117ce81a3000164736f6c634300081e0033",
+  "deployedBytecode": "0x60808060405260043610156011575f80fd5b5f3560e01c9081634e7f911d14607f5750806361720d901460695763c4c44d5a146039575f80fd5b3460655760203660031901126065576004356001600160a01b0381160360655760205f54604051908152f35b5f80fd5b3460655760203660031901126065576004355f55005b346065575f3660031901126065576020905f548152f3fea2646970667358221220473f7492af2c321c1510da9676e463d688af02024b7f7a4bd4c117ce81a3000164736f6c634300081e0033",
+  "linkReferences": {},
+  "deployedLinkReferences": {}
+}

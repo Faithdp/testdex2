@@ -1,0 +1,50 @@
+{
+  "configVersion": "1.0.0",
+  "name": "Hydra Generated DEX",
+  "chain": "<network>",
+  "chainId": 0,
+  "network": "<network>",
+  "deployedAt": "",
+  "deployer": "",
+  "modules": {
+    "staking": false,
+    "demoTrading": false,
+    "yieldFarming": false,
+    "lending": false,
+    "copyTrading": false,
+    "nftMarketplace": false
+  },
+  "enabledModules": [],
+  "moduleMetadata": {},
+  "tokens": {
+    "tokenA": "",
+    "tokenB": ""
+  },
+  "pool": {
+    "volatileFeeBps": 0,
+    "stableFeeBps": 0,
+    "supportedPairs": []
+  },
+  "liquidity": {
+    "initialAmountA": "",
+    "initialAmountB": ""
+  },
+  "gasConfig": {},
+  "contracts": {
+    "tokenA": "",
+    "tokenB": "",
+    "router": "",
+    "bridge": "",
+    "faucet": "",
+    "pointsTracker": "",
+    "demoTrading": "",
+    "lendingPool": "",
+    "stakingRewards": "",
+    "yieldFarm": "",
+    "copyTrading": "",
+    "hydraNFT": "",
+    "hydraMarketplace": ""
+  },
+  "generatedAt": "",
+  "verification": {}
+}
